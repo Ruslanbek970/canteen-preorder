@@ -49,7 +49,7 @@
 
 | Автор | GitHub | Роль |
 |---|---|---|
-| Русланбек _(фамилия)_ | [@Ruslanbek970](https://github.com/Ruslanbek970) | вся система: frontend, backend, база данных, тесты, инфраструктура, документация |
+| Русланбек Толаметов| [@Ruslanbek970](https://github.com/Ruslanbek970) | вся система: frontend, backend, база данных, тесты, инфраструктура, документация |
 
 ## Проблема и целевые пользователи
 
@@ -241,7 +241,7 @@ Docker с Compose (Linux). Docker Desktop должен быть запущен (
 ```powershell
 git clone https://github.com/Ruslanbek970/canteen-preorder.git
 cd canteen-preorder
-copy .env.example .env        # в Linux/macOS: cp .env.example .env
+copy .env.example .env        
 docker compose up -d --build
 ```
 
@@ -290,8 +290,8 @@ Grafana и Prometheus: `docker compose --profile monitoring up -d prometheus gra
 Всё применяется само при старте backend. Вручную:
 
 ```powershell
-docker compose exec backend alembic upgrade head        # миграции
-docker compose exec backend python -m scripts.seed      # пересоздать демо-данные
+docker compose exec backend alembic upgrade head        
+docker compose exec backend python -m scripts.seed     
 ```
 
 Подключиться к базе своим клиентом (pgAdmin, DBeaver): host `localhost`, port `5432`,
